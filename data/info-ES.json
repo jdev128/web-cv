@@ -763,10 +763,10 @@
 				"city": "Esquel",
 				"country": "Argentina"
 			},
-			"averageGrade": "9.27",
+			"averageGrade": "9.25",
 			"finished": false,
 			"hidden": false,
-			"status": "En curso - Finalización estimada: Diciembre 2026",
+			"status": "Finalizado - Diciembre 2026",
 			"startDate": "2013-02-04T00:00:00.000-03:00",
 			"endDate": null
 		},
@@ -780,7 +780,7 @@
 			"averageGrade": "9.53",
 			"finished": true,
 			"hidden": true,
-			"status": "Finalizado en Noviembre 2012",
+			"status": "Finalizado - Noviembre 2012",
 			"startDate": "2010-02-01T00:00:00.000-03:00",
 			"endDate": "2012-11-30T00:00:00.000-03:00"
 		}
